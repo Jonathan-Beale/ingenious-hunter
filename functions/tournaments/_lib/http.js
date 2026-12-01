@@ -89,7 +89,7 @@ export function page(title, bodyHtml, opts = {}) {
 <meta property="og:title" content="${esc(title)}"><meta property="og:image" content="https://ingenioushunter.gg/assets/og.png">
 <style>${HEAD_CSS}</style><link rel="stylesheet" href="/assets/tournament.css">${opts.head || ''}</head>
 <body class="${opts.bodyClass || ''}">${HEADER_HTML}<main class="wrap tmain">${bodyHtml}</main>
-<footer class="tfoot"><div class="wrap">Ingenious Hunter is not endorsed by Riot Games. · <a href="/">ingenioushunter.gg</a></div></footer></body></html>`;
+<footer class="tfoot"><div class="wrap">Ingenious Hunter is not endorsed by Riot Games. · <a href="/">ingenioushunter.gg</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></div></footer></body></html>`;
   return new Response(html, {
     headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': opts.cache || 'no-cache', 'x-content-type-options': 'nosniff' },
   });
