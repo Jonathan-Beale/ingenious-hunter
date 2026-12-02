@@ -69,7 +69,7 @@ const BODY = `<article class="legal">
 <p>We do not sell your personal information, and we don't use third-party advertising networks.</p>
 
 <h2>7. Data retention</h2>
-<p>We keep information only as long as needed for the purposes described above. Website visit analytics and app telemetry are retained for operational analysis; tournament registration data is kept to run the event and maintain a record of results; your waitlist email is kept until you ask us to remove it. You can ask us to delete personal information you've provided at any time (see "Your rights"), and we'll honor the request.</p>
+<p>We keep information only as long as needed for the purposes described above. Website visit analytics and app usage telemetry are retained for up to 12 months and then automatically deleted; tournament registration data is kept to run the event and maintain a record of results; your waitlist email is kept until you ask us to remove it. You can ask us to delete personal information you've provided at any time (see "Your rights"), and we'll honor the request.</p>
 
 <h2>8. Your rights</h2>
 <p>Wherever you live, you can email us to ask what personal information we hold about you, to correct it, or to have it deleted, and we'll respond within a reasonable time.</p>
