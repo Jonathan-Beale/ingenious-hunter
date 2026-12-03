@@ -51,6 +51,9 @@ export function injectMeta(html, name, slug, role, ogImage) {
     .replace(/(<meta property="og:title" content=")[^"]*(">)/, '$1' + n + rl + ' Build &amp; Runes · Ingenious Hunter$2')
     .replace(/(<meta property="og:description" content=")[^"]*(">)/, '$1' + desc + '$2')
     .replace(/(<link rel="canonical" href=")[^"]*(">)/, '$1' + canon + '$2')
+    // Per-page H1: the SPA shell's hero H1 is identical on every /builds page ("Any champion…"),
+    // a duplicate-H1 signal across 900+ URLs. Give each champion/role page a unique, keyword-rich H1.
+    .replace('<h1>Any champion. Every <span class="red">build, item &amp; rune</span>.</h1>', '<h1>' + n + rl + ' build &amp; win rate — <span class="red">best items &amp; runes</span></h1>')
     .replace(/(<meta property="og:image" content=")[^"]*(">)/, ogImage ? '$1' + ESC(ogImage) + '$2' : '$&')
     .replace(/(<meta name="twitter:image" content=")[^"]*(">)/, ogImage ? '$1' + ESC(ogImage) + '$2' : '$&')
     .replace('</head>', ldTag + '</head>'));
@@ -63,7 +66,14 @@ function injectHubIndex(html, map) {
     .map(([slug, nm]) => '<a href="/builds/' + slug + '">' + ESC(nm) + '</a>').join('');
   const nav = '<nav class="champ-index" aria-label="All champions"><h2>All champion builds</h2>' + links + '</nav>'
     + '<style>.champ-index{max-width:1120px;margin:26px auto 44px;padding:0 20px}.champ-index h2{font-family:var(--fh,inherit);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#b5bac4;margin:0 0 12px;text-shadow:0 1px 10px rgba(0,0,0,.92),0 0 3px rgba(0,0,0,.95)}.champ-index a{display:inline-block;margin:0 12px 7px 0;color:#e2e5ea;text-decoration:none;font-size:13px;font-weight:600;text-shadow:0 1px 10px rgba(0,0,0,.92),0 0 3px rgba(0,0,0,.95)}.champ-index a:hover{color:#ff3b3b}</style>';
-  return withBase(html.replace('</body>', nav + '</body>'));
+  const ld = '<script type="application/ld+json">' + JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'CollectionPage',
+    name: 'Champion Builds — Ingenious Hunter',
+    url: 'https://ingenioushunter.gg/builds/',
+    description: 'Causal Win-Probability (WPA) builds, items and runes for every League of Legends champion in Gold+ ranked games.',
+    isPartOf: { '@type': 'WebSite', name: 'Ingenious Hunter', url: 'https://ingenioushunter.gg' },
+  }).replace(/</g, '\\u003c') + '</script>';
+  return withBase(html.replace('</body>', nav + ld + '</body>'));
 }
 // --- Server-side champion analytics (real data from builds/data/champ/<numericId>.json) ---
 let META = null;      // per-isolate cache: builds/data/meta.json .meta
@@ -114,6 +124,7 @@ export function championContentBlock(data, numId, name, slug, role, meta) {
   const patch = meta.descriptivePatchPublic || meta.wrLastPublic || meta.patchPublic
     || meta.wrLast || (meta.curPatches && meta.curPatches[0]) || meta.patch || '';
   const tier = meta.tier || 'ranked';
+  const causal = meta.causalPatchPublic ? ESC(meta.causalPatchPublic) : '';
   const nm = ESC(name) + (roleDisp ? ' ' + ESC(roleDisp) : '');
   let h = '<section class="champ-seo" aria-label="' + nm + ' build analytics">';
   h += '<h2>' + nm + ' build' + (patch ? ' — patch ' + ESC(patch) : '') + ' · ' + ESC(tier) + '</h2>';
@@ -138,7 +149,7 @@ export function championContentBlock(data, numId, name, slug, role, meta) {
   const page = entry.page || {};
   const runes = (page.primary || []).filter((r) => r && r.n && typeof r.w === 'number').sort((a, b) => b.w - a.w).slice(0, 4);
   if ((page.keystone && page.keystone.n) || runes.length) {
-    h += '<h3>' + ESC(name) + ' runes — ranked by WPA</h3><ul class="champ-seo-list">';
+    h += '<h3>' + ESC(name) + ' runes — ranked by causal WPA' + (causal ? ' (through patch ' + causal + ')' : '') + '</h3><ul class="champ-seo-list">';
     if (page.keystone && page.keystone.n) h += '<li><span class="cs-n">Keystone: ' + ESC(page.keystone.n) + '</span> (WPA ' + (fmtWpa(page.keystone.w) || '—') + (fmtInt(page.keystone.g) ? ', ' + fmtInt(page.keystone.g) + ' games' : '') + ')</li>';
     for (const r of runes) h += '<li><span class="cs-n">' + ESC(r.n) + '</span> (WPA ' + fmtWpa(r.w) + (fmtInt(r.g) ? ', ' + fmtInt(r.g) + ' games' : '') + ')</li>';
     h += '</ul>';
