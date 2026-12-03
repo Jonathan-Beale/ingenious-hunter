@@ -2,7 +2,7 @@
 // states missing/low-sample data transparently (no fabrication).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { championContentBlock, pageIsIndexable, roleGameCount, ROLE_INDEX_MIN_GAMES, injectChampionContent } from '../functions/builds/[[path]].js';
+import { championContentBlock, pageIsIndexable, roleGameCount, ROLE_INDEX_MIN_GAMES, injectChampionContent, onRequestGet, notFoundHtml } from '../functions/builds/[[path]].js';
 
 const meta = { curPatches: ['16.22'], patch: '16.21', tier: 'Gold+' };
 // shape mirrors builds/data/champ/<id>.json (verified against live Ahri data)
@@ -109,4 +109,72 @@ test('aggregate page stays index,follow even at low total sample', () => {
   const out = injectChampionContent(sAgg, gData(10), '266', 'Aatrox', 'aatrox', null, { tier: 'Gold+' });
   assert.match(out, /<meta name="robots" content="index,follow">/);
   assert.doesNotMatch(out, /noindex/);
+});
+
+// ── Soft-404 fix: unknown champion slugs / bad URLs return a genuine HTTP 404, valid routes stay 200 ──
+const SHELL_HTML = '<!doctype html><html><head><meta charset="utf-8"><title>t</title>'
+  + '<meta name="description" content="d"><meta name="robots" content="index,follow">'
+  + '<meta property="og:title" content="o"><meta property="og:description" content="od">'
+  + '<meta property="og:image" content="oi"><meta name="twitter:image" content="ti">'
+  + '<link rel="canonical" href="c"></head><body><h1>Any champion. Every <span class="red">build, item &amp; rune</span>.</h1></body></html>';
+function mockEnv(extra = {}) {
+  const objs = {
+    'builds/slugs.json': JSON.stringify({ aatrox: { n: 'Aatrox', k: 'Aatrox' } }),
+    'builds/index.html': SHELL_HTML,
+    'builds/data/meta.json': JSON.stringify({ meta: { tier: 'Gold+', descriptivePatchPublic: '26.23' } }),
+    'builds/data/champ/266.json': JSON.stringify({ '266|all': { cur: { g: 5000, wr: 0.5, items: [] }, page: {} }, '266|2': { cur: { g: 4000, wr: 0.51, items: [] }, page: {} } }),
+    'builds/patch.html': '<!doctype html><html><head><meta charset="utf-8"><title>Patch</title></head><body>patch</body></html>',
+    ...extra,
+  };
+  return { BETA_BUCKET: { get: async (k) => (k in objs && objs[k] != null) ? { key: k, text: async () => objs[k] } : null } };
+}
+const reqGet = (segs) => onRequestGet({ env: mockEnv(), params: { path: segs } });
+
+test('notFoundHtml is a self-contained noindex page linking back to the directory', () => {
+  const h = notFoundHtml();
+  assert.match(h, /noindex/);
+  assert.match(h, /href="\/builds\/"/);
+  assert.match(h, /404/);
+});
+
+test('valid champion /builds/aatrox -> 200', async () => {
+  const r = await reqGet(['aatrox']);
+  assert.equal(r.status, 200);
+  assert.match(await r.text(), /Aatrox build/); // SSR champion content present
+});
+
+test('valid role /builds/aatrox/mid -> 200', async () => {
+  const r = await reqGet(['aatrox', 'mid']);
+  assert.equal(r.status, 200);
+});
+
+test('unknown role /builds/aatrox/wizard -> 200 (renders aggregate champion page, role ignored)', async () => {
+  const r = await reqGet(['aatrox', 'wizard']);
+  assert.equal(r.status, 200);
+  const body = await r.text();
+  assert.match(body, /Aatrox build/);
+  assert.doesNotMatch(body, /That champion build/); // not the 404 page
+});
+
+test('unknown champion slug /builds/notachamp -> genuine 404 error page', async () => {
+  const r = await reqGet(['notachamp']);
+  assert.equal(r.status, 404);
+  assert.equal(r.headers.get('x-robots-tag'), 'noindex');
+  assert.match(await r.text(), /That champion build/);
+});
+
+test('deep bad nav /builds/aatrox/mid/extra -> 404', async () => {
+  const r = await reqGet(['aatrox', 'mid', 'extra']);
+  assert.equal(r.status, 404);
+});
+
+test('static page /builds/patch -> 200 (preserved)', async () => {
+  const r = await reqGet(['patch']);
+  assert.equal(r.status, 200);
+  assert.match(await r.text(), /patch/);
+});
+
+test('hub /builds/ -> 200 (preserved)', async () => {
+  const r = await onRequestGet({ env: mockEnv(), params: { path: [] } });
+  assert.equal(r.status, 200);
 });

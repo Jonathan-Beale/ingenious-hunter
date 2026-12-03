@@ -1492,7 +1492,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/patch": {
-"hash": "3c6348b255806446",
+"hash": "564703a82a4817f4",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/poppy": {
@@ -1581,6 +1581,10 @@
 },
 "https://ingenioushunter.gg/builds/rammus/support": {
 "hash": "b73c5b25c73d9e53",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/record-without-copyrighted-music": {
+"hash": "1a342951499a6bec",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/reksai": {
@@ -2337,6 +2341,10 @@
 },
 "https://ingenioushunter.gg/builds/warwick/top": {
 "hash": "1781e3a29b4bdd2a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/wpa-methodology": {
+"hash": "7410eda765977e6f",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/xayah": {

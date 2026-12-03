@@ -194,6 +194,29 @@ export function injectChampionContent(html, data, numId, name, slug, role, meta)
   return withBase(out.replace('</body>', block + CHAMP_SEO_CSS + '</body>'));
 }
 
+// Branded, self-contained 404 page for an unknown /builds navigation (bad champion slug / bad URL).
+// Server-rendered, noindex, links back to the champion directory. Returned WITH HTTP 404 status so a
+// crawler sees a hard 404 instead of the 200 SPA shell (which read as a soft-404 — an indexable,
+// generic "page" at every nonexistent URL). Not used for valid champion/role/aggregate/static routes.
+export function notFoundHtml() {
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8">'
+    + '<meta name="viewport" content="width=device-width,initial-scale=1">'
+    + '<meta name="robots" content="noindex,follow">'
+    + '<title>Page not found · Ingenious Hunter</title>'
+    + '<style>html,body{margin:0;height:100%}body{background:#0A0A0A;color:#fff;'
+    + 'font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}'
+    + '.c{max-width:520px;padding:32px 24px}.e{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#FF1E1E;font-weight:700}'
+    + 'h1{font-size:clamp(26px,6vw,38px);margin:10px 0 6px;letter-spacing:.01em}p{color:#CCC;margin:0 0 22px}'
+    + '.a{display:inline-block;margin:0 6px 8px;padding:11px 18px;border-radius:9px;text-decoration:none;font-weight:700;'
+    + 'background:#7A0909;border:1px solid rgba(255,30,30,.45);color:#fff}.a:hover{background:#FF1E1E}'
+    + '.a.alt{background:#141414;border-color:#2D2D2D}</style></head><body><div class="c">'
+    + '<div class="e">404 — Not found</div><h1>That champion build doesn’t exist</h1>'
+    + '<p>The page you’re looking for isn’t here. It may be a mistyped champion name or an old link.</p>'
+    + '<a class="a" href="/builds/">Browse all champion builds</a>'
+    + '<a class="a alt" href="/">Ingenious Hunter home</a></div></body></html>';
+}
+const NOT_FOUND_HEADERS = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', 'x-content-type-options': 'nosniff', 'x-robots-tag': 'noindex' };
+
 export async function onRequestGet(context) {
   const { env, params } = context;
   if (!env.BETA_BUCKET) return new Response(JSON.stringify({ error: 'not_configured' }), { status: 500, headers: { 'content-type': 'application/json' } });
@@ -238,9 +261,15 @@ export async function onRequestGet(context) {
     if (idx) return new Response(injectHubIndex(await idx.text(), await getSlugs(env)),
       { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', 'x-content-type-options': 'nosniff' } });
   }
-  const key = isNav ? 'builds/index.html' : 'builds/' + rel;
-  let obj = await env.BETA_BUCKET.get(key);
-  if (!obj && !isNav) obj = await env.BETA_BUCKET.get('builds/index.html'); // deep-link fallback -> SPA
+  // A NAVIGATION that reached here matched no champion, no static page, and no hub -> it's an unknown
+  // slug / bad URL. Return a genuine HTTP 404 with a branded, crawlable error page (not the 200 SPA
+  // shell, which was a soft-404). Valid champion/aggregate/role pages + /builds + /builds/patch all
+  // returned above, so they are preserved; an unknown 2nd segment still rendered its champion page.
+  if (isNav) return new Response(notFoundHtml(), { status: 404, headers: NOT_FOUND_HEADERS });
+  // asset path (has a '.'): serve the file; a missing asset falls back to the SPA shell for client
+  // deep-links, else a real 404.
+  let obj = await env.BETA_BUCKET.get('builds/' + rel);
+  if (!obj) obj = await env.BETA_BUCKET.get('builds/index.html'); // deep-link fallback -> SPA
   if (!obj) return new Response(JSON.stringify({ error: 'not_found' }), { status: 404, headers: { 'content-type': 'application/json' } });
   const servedKey = obj.key || key;
   const ext = servedKey.split('.').pop().toLowerCase();
