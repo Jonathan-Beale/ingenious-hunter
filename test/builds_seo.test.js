@@ -2,7 +2,7 @@
 // states missing/low-sample data transparently (no fabrication).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { championContentBlock } from '../functions/builds/[[path]].js';
+import { championContentBlock, pageIsIndexable, roleGameCount, ROLE_INDEX_MIN_GAMES, injectChampionContent } from '../functions/builds/[[path]].js';
 
 const meta = { curPatches: ['16.22'], patch: '16.21', tier: 'Gold+' };
 // shape mirrors builds/data/champ/<id>.json (verified against live Ahri data)
@@ -64,4 +64,49 @@ test('low sample is flagged', () => {
   const h = championContentBlock({ '7|all': { cur: { g: 24, wr: 0.3333, items: [] }, page: {} } }, '7', 'Thin', 'thin', null, meta);
   assert.match(h, /33\.3% over 24 games/);
   assert.match(h, /limited sample this patch/);
+});
+
+// ── Index/noindex threshold (P0.4): a role page needs >= 100 role-specific games ──
+const gData = (g) => ({ '266|0': { cur: { g, wr: 0.5, items: [] }, page: {} }, '266|all': { cur: { g: 5000, wr: 0.5, items: [] }, page: {} } });
+
+test('ROLE_INDEX_MIN_GAMES is 100', () => { assert.equal(ROLE_INDEX_MIN_GAMES, 100); });
+
+test('role page boundary: 0 and 99 games -> NOT indexable, 100 -> indexable', () => {
+  assert.equal(roleGameCount(gData(0), '266', 'top'), 0);
+  assert.equal(pageIsIndexable(gData(0), '266', 'top'), false);   // 0
+  assert.equal(pageIsIndexable(gData(99), '266', 'top'), false);  // 99 (just below)
+  assert.equal(pageIsIndexable(gData(100), '266', 'top'), true);  // 100 (at threshold)
+  assert.equal(pageIsIndexable(gData(101), '266', 'top'), true);  // 101
+});
+
+test('role page with NO entry counts as 0 games -> not indexable', () => {
+  const d = { '266|all': { cur: { g: 5000 } } }; // no support (|4) entry
+  assert.equal(roleGameCount(d, '266', 'support'), 0);
+  assert.equal(pageIsIndexable(d, '266', 'support'), false);
+});
+
+test('aggregate champion page is always indexable regardless of sample', () => {
+  assert.equal(pageIsIndexable(gData(3), '266', null), true);
+  assert.equal(roleGameCount(gData(3), '266', null), null); // null = not a role gate
+});
+
+const shell = '<head><meta name="robots" content="index,follow"><link rel="canonical" href="https://ingenioushunter.gg/builds/aatrox/top"></head><body></body>';
+
+test('thin role page -> robots noindex,follow, self-canonical preserved', () => {
+  const out = injectChampionContent(shell, gData(50), '266', 'Aatrox', 'aatrox', 'top', { tier: 'Gold+' });
+  assert.match(out, /<meta name="robots" content="noindex,follow">/);
+  assert.match(out, /rel="canonical" href="https:\/\/ingenioushunter\.gg\/builds\/aatrox\/top"/);
+});
+
+test('well-sampled role page (100+) -> robots stays index,follow', () => {
+  const out = injectChampionContent(shell, gData(2403), '266', 'Aatrox', 'aatrox', 'top', { tier: 'Gold+' });
+  assert.match(out, /<meta name="robots" content="index,follow">/);
+  assert.doesNotMatch(out, /noindex/);
+});
+
+test('aggregate page stays index,follow even at low total sample', () => {
+  const sAgg = shell.replace('/aatrox/top', '/aatrox');
+  const out = injectChampionContent(sAgg, gData(10), '266', 'Aatrox', 'aatrox', null, { tier: 'Gold+' });
+  assert.match(out, /<meta name="robots" content="index,follow">/);
+  assert.doesNotMatch(out, /noindex/);
 });

@@ -78,6 +78,23 @@ function injectHubIndex(html, map) {
 // --- Server-side champion analytics (real data from builds/data/champ/<numericId>.json) ---
 let META = null;      // per-isolate cache: builds/data/meta.json .meta
 const ROLE_IDX = { top: 0, jungle: 1, mid: 2, bot: 3, support: 4 };
+// Index-quality threshold: a role page needs at least this many ROLE-SPECIFIC games to stay
+// indexable; below it the page is noindex,follow (thin-sample content). The aggregate champion
+// page (/builds/<slug>) is ALWAYS indexable. gen_sitemap.py applies the IDENTICAL rule + threshold
+// so the sitemap never advertises a URL this Function noindexes. Keep the two in lockstep.
+export const ROLE_INDEX_MIN_GAMES = 100;
+// Role-specific game count for a champion entry (0 when the role has no entry), used by the gate.
+export function roleGameCount(data, numId, role) {
+  if (!role || !(role in ROLE_IDX)) return null; // aggregate page / unknown role: not a role gate
+  const e = data && data[numId + '|' + ROLE_IDX[role]];
+  const g = e && e.cur ? e.cur.g : 0;
+  return typeof g === 'number' && isFinite(g) ? g : 0;
+}
+// True when a page is eligible for indexing. Aggregate pages always; role pages only at >= threshold.
+export function pageIsIndexable(data, numId, role) {
+  if (!role) return true;                        // aggregate champion page always indexed
+  return roleGameCount(data, numId, role) >= ROLE_INDEX_MIN_GAMES;
+}
 // Static DDragon key -> numeric champion id for every current champion (from champion.json 16.23.1).
 // Baked in so the hot path needs NO external fetch: faster cold requests, and a transient DDragon
 // outage can never blank champion SSR. DDragon is consulted only for a champion NEWER than this map
@@ -168,7 +185,13 @@ export function championContentBlock(data, numId, name, slug, role, meta) {
 const CHAMP_SEO_CSS = '<style>.champ-seo{max-width:1120px;margin:30px auto 52px;padding:22px 20px 4px;border-top:1px solid rgba(255,255,255,.08)}.champ-seo h2{font-family:var(--fh,inherit);font-size:17px;color:#fff;margin:0 0 10px;text-shadow:0 1px 10px rgba(0,0,0,.92),0 0 3px rgba(0,0,0,.95)}.champ-seo h3{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#b5bac4;margin:20px 0 9px;text-shadow:0 1px 10px rgba(0,0,0,.92)}.champ-seo p{color:#d6d9df;font-size:14px;max-width:760px;margin:0 0 10px;text-shadow:0 1px 8px rgba(0,0,0,.9)}.champ-seo .champ-seo-lead strong{color:#fff}.champ-seo-wr strong{color:#fff}.champ-seo-list{list-style:none;margin:0 0 6px;padding:0;max-width:760px}.champ-seo-list li{color:#d6d9df;font-size:13.5px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.05);text-shadow:0 1px 8px rgba(0,0,0,.9)}.champ-seo-list .cs-n{color:#fff;font-weight:600}.champ-seo-note{color:#aeb3bd;font-style:italic}.champ-seo-links a{display:inline-block;margin:0 12px 7px 0;color:#e2e5ea;font-size:13px;font-weight:600;text-shadow:0 1px 10px rgba(0,0,0,.92)}.champ-seo-links a:hover{color:#ff3b3b}</style>';
 export function injectChampionContent(html, data, numId, name, slug, role, meta) {
   const block = championContentBlock(data, numId, name, slug, role, meta);
-  return withBase(html.replace('</body>', block + CHAMP_SEO_CSS + '</body>'));
+  let out = html;
+  // Thin low-sample role page -> noindex,follow (keeps it reachable + link-equity flowing, out of
+  // the index). Self-canonical is preserved (set in injectMeta); never applied to aggregate pages.
+  if (!pageIsIndexable(data, numId, role)) {
+    out = out.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex,follow">');
+  }
+  return withBase(out.replace('</body>', block + CHAMP_SEO_CSS + '</body>'));
 }
 
 export async function onRequestGet(context) {

@@ -1,0 +1,2594 @@
+{
+"https://ingenioushunter.gg/": {
+"hash": "6d1e82cbcfd558c3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/": {
+"hash": "cee8643ecd385e04",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aatrox": {
+"hash": "427ea3e709c9c769",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aatrox/jungle": {
+"hash": "8227417f93e1dd9a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aatrox/mid": {
+"hash": "d74ea98e5c0d1f13",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aatrox/top": {
+"hash": "c0a47692fa1dccf0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ahri": {
+"hash": "d7be1144b6697a1b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ahri/bot": {
+"hash": "4dd2932b4a99a7e1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ahri/mid": {
+"hash": "a48eaa538b238e34",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ahri/support": {
+"hash": "2b5273a54abe707a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ahri/top": {
+"hash": "0eeb336d47013ce9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akali": {
+"hash": "33a2785a436a4c5b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akali/mid": {
+"hash": "e833da75285dbc5a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akali/top": {
+"hash": "fc351859b30bf248",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akshan": {
+"hash": "00ff386730b35006",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akshan/bot": {
+"hash": "4aadc8adaa9c2922",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akshan/mid": {
+"hash": "68f630b470e83dfe",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/akshan/top": {
+"hash": "e3b8105574c4e21f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/alistar": {
+"hash": "6a407b438f81fe6f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/alistar/support": {
+"hash": "a460baa05733a14c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ambessa": {
+"hash": "3d5a6e16b1706bc5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ambessa/jungle": {
+"hash": "b856b8a1f6d86318",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ambessa/mid": {
+"hash": "b439b7837ec442ec",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ambessa/top": {
+"hash": "0d2c1030663c52bb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/amumu": {
+"hash": "d21c66f48dc790ec",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/amumu/jungle": {
+"hash": "36d5860deda4e67a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/amumu/support": {
+"hash": "79d9aa2e7dd370a1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/anivia": {
+"hash": "b112b44128f3ab63",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/anivia/bot": {
+"hash": "8132e4ca94d485ff",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/anivia/mid": {
+"hash": "5082805600b8dd0f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/anivia/support": {
+"hash": "ba4ac4839fc12c22",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/anivia/top": {
+"hash": "eb728dbc59866a3b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/annie": {
+"hash": "93570fe394d09884",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/annie/mid": {
+"hash": "a2af80315193d690",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/annie/support": {
+"hash": "03f2d534beb29833",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/annie/top": {
+"hash": "f0b8d97cfee93d6b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aphelios": {
+"hash": "99b33255301fac31",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aphelios/bot": {
+"hash": "3453c2b24d4658ee",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ashe": {
+"hash": "423244c771193b05",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ashe/bot": {
+"hash": "3e7f079d7e17c8aa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ashe/support": {
+"hash": "45f976df553a3c90",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurelionsol": {
+"hash": "536733f8fe80d34a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurelionsol/bot": {
+"hash": "ca8457415bd47899",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurelionsol/mid": {
+"hash": "9a306e1e866aa217",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurelionsol/top": {
+"hash": "495b656dad838e40",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurora": {
+"hash": "250f8be593cc7e9d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurora/bot": {
+"hash": "e116f2b7491e455e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurora/mid": {
+"hash": "9d354d82a9240486",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/aurora/top": {
+"hash": "65303504a47bc576",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/azir": {
+"hash": "e6b31525ba50fa38",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/azir/bot": {
+"hash": "fdfd6015352894b5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/azir/mid": {
+"hash": "83780afced4fd4d3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/azir/top": {
+"hash": "1ae1b33f31b5d597",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/bard": {
+"hash": "acaa6cc2b81cd52f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/bard/support": {
+"hash": "fa4e56eb2929548b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/belveth": {
+"hash": "bba7bfbb0ec7a409",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/belveth/jungle": {
+"hash": "2e17c8462ac0e6d4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/blitzcrank": {
+"hash": "067567b58305cde3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/blitzcrank/support": {
+"hash": "a21c75582eb4a6fe",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand": {
+"hash": "a3ca1d6d94fa8896",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand/bot": {
+"hash": "e7caa56990e1812d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand/jungle": {
+"hash": "f4ac134ef4f9805c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand/mid": {
+"hash": "46a3c641efbcafc0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand/support": {
+"hash": "c45de94fcb0a39cb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/brand/top": {
+"hash": "507d10b1e2d1e94a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/braum": {
+"hash": "fab5164cfe59e228",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/braum/support": {
+"hash": "34fe87acef7596a7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/briar": {
+"hash": "5af13449b1c101db",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/briar/jungle": {
+"hash": "1c1e5fbfe8607158",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/briar/mid": {
+"hash": "d3edf48563d90f51",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/briar/top": {
+"hash": "0cf50fb406ddc9a1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/caitlyn": {
+"hash": "a25167a7bcdd8a2a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/caitlyn/bot": {
+"hash": "27b1e45e6ca305c6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/caitlyn/mid": {
+"hash": "3226bcdc95735829",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/camille": {
+"hash": "f4eeca877727e05c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/camille/mid": {
+"hash": "1b4f9be0bfc3917f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/camille/support": {
+"hash": "c25c12193951bb03",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/camille/top": {
+"hash": "9b65b89ceb9d02c7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/cassiopeia": {
+"hash": "89f98d4e697e8a17",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/cassiopeia/bot": {
+"hash": "98e808caaa5ac51e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/cassiopeia/mid": {
+"hash": "ce3d17894c2fa343",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/cassiopeia/top": {
+"hash": "be254101852f05d8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/chogath": {
+"hash": "c2e340f3c6fc838f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/chogath/jungle": {
+"hash": "042bb63885b116a5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/chogath/mid": {
+"hash": "374c919d319a435e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/chogath/support": {
+"hash": "fd6783273bb5c880",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/chogath/top": {
+"hash": "86ae7047dc2236b6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/corki": {
+"hash": "5c8170ce390e4896",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/corki/bot": {
+"hash": "21a7963151fe0a04",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/corki/mid": {
+"hash": "673c400e96e06d20",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/corki/top": {
+"hash": "cc84c540debe28db",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/darius": {
+"hash": "efe4ab68357fca0a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/darius/jungle": {
+"hash": "6bfc68d2c1ffeec3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/darius/mid": {
+"hash": "cfc2b212310030ef",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/darius/top": {
+"hash": "8ff3e199a00d25aa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/diana": {
+"hash": "69bdfad8a594e129",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/diana/jungle": {
+"hash": "75796347590e7d03",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/diana/mid": {
+"hash": "101684edf71dc2b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/diana/top": {
+"hash": "230981b8307f4ff9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/draven": {
+"hash": "ef2577a5c2b59e88",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/draven/bot": {
+"hash": "4415c2f02364868c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/draven/mid": {
+"hash": "c387d1bca79d2383",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/draven/top": {
+"hash": "e01ef893c53eed3d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/drmundo": {
+"hash": "1f2b2e1057231e44",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/drmundo/jungle": {
+"hash": "385d424d44371b47",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/drmundo/mid": {
+"hash": "918de080be252072",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/drmundo/top": {
+"hash": "a39d76f56716e3a7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko": {
+"hash": "1d7d62d42b980c8f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko/bot": {
+"hash": "b5db0f4cde4ab256",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko/jungle": {
+"hash": "915e56bb437c673e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko/mid": {
+"hash": "11cc6927f27b4340",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko/support": {
+"hash": "bc292a7d38b834b3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ekko/top": {
+"hash": "d7f42c8bf5c407c6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/elise": {
+"hash": "044614d2b3048fd8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/elise/jungle": {
+"hash": "c5b08667c244f3ca",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/elise/support": {
+"hash": "2a646fd275d40bcd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/elise/top": {
+"hash": "080d14e6bb61a8b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/evelynn": {
+"hash": "199503f4956bce6f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/evelynn/jungle": {
+"hash": "50e4e580b6c7790f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ezreal": {
+"hash": "e5156624deb8f404",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ezreal/bot": {
+"hash": "6b3fd1b61acda701",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ezreal/mid": {
+"hash": "b72f2a53e9f8b383",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ezreal/support": {
+"hash": "1c88793104cf6a05",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ezreal/top": {
+"hash": "852e3db6a280483f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiddlesticks": {
+"hash": "6303022d7cbe8750",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiddlesticks/jungle": {
+"hash": "3c50c1270e85e7af",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiddlesticks/support": {
+"hash": "a57f32bba21186ee",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiddlesticks/top": {
+"hash": "7a8d62a59b2e0ce5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiora": {
+"hash": "9188d77faf285cc8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiora/bot": {
+"hash": "c547cfc7f399e6e3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiora/mid": {
+"hash": "0ed7f3ae3e6b9db7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiora/support": {
+"hash": "e883fd12f157a022",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fiora/top": {
+"hash": "f33270b281ee8564",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fizz": {
+"hash": "d3eff93adee8cce8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fizz/jungle": {
+"hash": "f57d3fc2f221bc9c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fizz/mid": {
+"hash": "6bf2f1b81a4de70f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/fizz/top": {
+"hash": "1a1e9a8f7b8039b5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/galio": {
+"hash": "0ef74a2cb3345470",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/galio/mid": {
+"hash": "67fe8f54b92b161b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/galio/support": {
+"hash": "d701994800e4063c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/galio/top": {
+"hash": "58d8a88414f8fa32",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gangplank": {
+"hash": "8db5c9b94764cf59",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gangplank/mid": {
+"hash": "d972c8e244a7ab7d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gangplank/top": {
+"hash": "22ecfc9946a82498",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/garen": {
+"hash": "9ca0349141c7e9a5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/garen/mid": {
+"hash": "0a3ee10d569389f6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/garen/top": {
+"hash": "032c6c665f5516df",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gnar": {
+"hash": "a72100d9722e074b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gnar/top": {
+"hash": "d301841a3b529557",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gragas": {
+"hash": "f52ac30f1b7b5eca",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gragas/jungle": {
+"hash": "8bb2380845e376a2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gragas/mid": {
+"hash": "9593a75c7fd7e80b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gragas/support": {
+"hash": "0e4a094ce3d88a7e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gragas/top": {
+"hash": "ac57a8b03671df0b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/graves": {
+"hash": "a613a6897a10f373",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/graves/jungle": {
+"hash": "348b53aa440d0ff2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gwen": {
+"hash": "3fa47d7527035977",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gwen/jungle": {
+"hash": "9e9938d7f1c4a8a7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gwen/mid": {
+"hash": "52364b380833c634",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/gwen/top": {
+"hash": "a95a6b3d5f57a389",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hecarim": {
+"hash": "b619e2b7b605d889",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hecarim/jungle": {
+"hash": "4f1f85c0efd82acb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/heimerdinger": {
+"hash": "4c2f4e162716f5df",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/heimerdinger/bot": {
+"hash": "d6b1d87f822d2f23",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/heimerdinger/mid": {
+"hash": "9d66527841e6dfac",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/heimerdinger/support": {
+"hash": "74513394bca8a328",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/heimerdinger/top": {
+"hash": "0fd6fb03a1740217",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hwei": {
+"hash": "65c9d803bbda5d43",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hwei/bot": {
+"hash": "25c00d00513ec010",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hwei/mid": {
+"hash": "257880511cfbb72d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hwei/support": {
+"hash": "daed57a5074c31d5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/hwei/top": {
+"hash": "60667ec01e091382",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/illaoi": {
+"hash": "c19c87f238564219",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/illaoi/top": {
+"hash": "ba786c591be30c87",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/irelia": {
+"hash": "b256afd0509d3bca",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/irelia/bot": {
+"hash": "0ec8418e2c385f27",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/irelia/mid": {
+"hash": "619397d616c0b058",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/irelia/top": {
+"hash": "efd09bf5028bf407",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ivern": {
+"hash": "f75282069e2642cc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ivern/jungle": {
+"hash": "82716741c24945b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ivern/support": {
+"hash": "478360d734d96dbb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ivern/top": {
+"hash": "db21e13489ff1854",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/janna": {
+"hash": "99fda3606a75e30b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/janna/support": {
+"hash": "7589e0345d5a6f53",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/janna/top": {
+"hash": "72df4dbb2b70a9c4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jarvaniv": {
+"hash": "b683a647370f2a90",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jarvaniv/jungle": {
+"hash": "5addfb13bafc61b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jarvaniv/support": {
+"hash": "921a956cb77560c7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jax": {
+"hash": "25783a0531a9c324",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jax/jungle": {
+"hash": "ea1b77eae450d66f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jax/mid": {
+"hash": "80c209a014b81cc6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jax/support": {
+"hash": "fbf9b9749ecee3a3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jax/top": {
+"hash": "d43b1f399178c821",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jayce": {
+"hash": "f6ade10cdf214401",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jayce/bot": {
+"hash": "8dd0953b0e00a0f8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jayce/jungle": {
+"hash": "e9231e80cc9bb953",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jayce/mid": {
+"hash": "5bc3469c6e1748cb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jayce/top": {
+"hash": "b81d4263af009200",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jhin": {
+"hash": "55aca21df6d543ac",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jhin/bot": {
+"hash": "e085c1914a07d5b7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jhin/mid": {
+"hash": "a188147557515346",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jhin/top": {
+"hash": "bed1642600305403",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jinx": {
+"hash": "2f014d6d14d6fe22",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/jinx/bot": {
+"hash": "a9129b61962510d9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kaisa": {
+"hash": "ec22909c552ddef8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kaisa/bot": {
+"hash": "f2052208e4d8c554",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kaisa/mid": {
+"hash": "91a0ec50528424e2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kaisa/top": {
+"hash": "b3632cf65e12d112",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kalista": {
+"hash": "98e346d4c2a312aa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kalista/bot": {
+"hash": "5ed915f96f8589da",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kalista/mid": {
+"hash": "9a84ee73c8a0df01",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kalista/top": {
+"hash": "5b0dd3b484215947",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karma": {
+"hash": "73805073d0123c5b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karma/mid": {
+"hash": "684fe34dbe14407c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karma/support": {
+"hash": "06b3225c297caa7e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karma/top": {
+"hash": "b1c420d12a810ff0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karthus": {
+"hash": "9277183caa150f8a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karthus/bot": {
+"hash": "19e5d2cb479b77c2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karthus/jungle": {
+"hash": "195f77cd5cae75c0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karthus/mid": {
+"hash": "db7c5d38d11bdcdb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/karthus/top": {
+"hash": "465864c11a4e590a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kassadin": {
+"hash": "a89421ac959ee9fa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kassadin/mid": {
+"hash": "3ece6515bc85329c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kassadin/top": {
+"hash": "d4f6db4b73b2f8fc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/katarina": {
+"hash": "0355e8fa537afaea",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/katarina/bot": {
+"hash": "cb30a5fc1ae47a64",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/katarina/mid": {
+"hash": "7a881a455ff6b295",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/katarina/top": {
+"hash": "6521fee97c237c97",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayle": {
+"hash": "31d67a3f28747019",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayle/mid": {
+"hash": "5157395d1e8e53e2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayle/top": {
+"hash": "25eef6781d1c4370",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayn": {
+"hash": "5d4ec0059074abb3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayn/jungle": {
+"hash": "0a981b03eb7cda94",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kayn/top": {
+"hash": "8c8dfd07a95d9508",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kennen": {
+"hash": "1398f676c0033bc1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kennen/mid": {
+"hash": "ef07803dfdf7e859",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kennen/top": {
+"hash": "e81c3626b40a9f0e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/khazix": {
+"hash": "78cba02b36fefe26",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/khazix/jungle": {
+"hash": "16ecc07a19245453",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kindred": {
+"hash": "1cbfed05de400822",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kindred/jungle": {
+"hash": "972edc2699bb344e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kled": {
+"hash": "ae3803c90bd9a8f7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kled/mid": {
+"hash": "277b82ddb629e653",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kled/top": {
+"hash": "b2db730f269f07dc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kogmaw": {
+"hash": "724102822193163a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kogmaw/bot": {
+"hash": "6699b606ac893232",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kogmaw/mid": {
+"hash": "046dd50fdfd43fe6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/kogmaw/top": {
+"hash": "7b639ecf4350261c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ksante": {
+"hash": "8e1103ef0b38e917",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ksante/mid": {
+"hash": "c9156a629a9b4397",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ksante/top": {
+"hash": "37b6f985c728fc6d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leblanc": {
+"hash": "eb9dc7eabfe3911e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leblanc/mid": {
+"hash": "6f301c2ab4ab90a4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leblanc/support": {
+"hash": "8cca9b4911d2fcb9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leblanc/top": {
+"hash": "e51660adc10b4f05",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leesin": {
+"hash": "0fd3d138de0d0c0a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leesin/jungle": {
+"hash": "ec5b5157cba8ab0c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leesin/mid": {
+"hash": "979891c9bc51864e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leesin/support": {
+"hash": "304b3832759d4ba6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leesin/top": {
+"hash": "d2fe339739a784bf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leona": {
+"hash": "486deeffa6414779",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/leona/support": {
+"hash": "20712c6fb2f7ff08",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lillia": {
+"hash": "a6f1082a83ffd4bc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lillia/jungle": {
+"hash": "59df1ba76dc76ce3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lissandra": {
+"hash": "aa4927fccc9673fd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lissandra/bot": {
+"hash": "985532dae810b8c7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lissandra/mid": {
+"hash": "c428da8bc70cb027",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lissandra/support": {
+"hash": "cc3899eebc3eb45c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lissandra/top": {
+"hash": "2b40ace1e7187d74",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke": {
+"hash": "3a90034c3a7eca63",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke/bot": {
+"hash": "9c4315fe4a23c353",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke/jungle": {
+"hash": "625afc6f81a54907",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke/mid": {
+"hash": "1f2abfb67deb62c9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke/support": {
+"hash": "489def78269ca3cd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/locke/top": {
+"hash": "4295f8c0ad14d1ab",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lucian": {
+"hash": "b755248b729915f1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lucian/bot": {
+"hash": "30ca1db4d36cb121",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lucian/mid": {
+"hash": "2abc6ac761f43138",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lucian/top": {
+"hash": "bfbd081d902b3ce1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lulu": {
+"hash": "b1178d2bdf1564c6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lulu/support": {
+"hash": "603e4e06ee72ed81",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lux": {
+"hash": "a8b078eeab00cd31",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lux/bot": {
+"hash": "3191e80166b1b008",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lux/mid": {
+"hash": "00b315ac2dfd706d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/lux/support": {
+"hash": "db80d9534d322450",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malphite": {
+"hash": "13d7118ad80ee71b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malphite/jungle": {
+"hash": "7e2b2de84c1ac66e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malphite/mid": {
+"hash": "7c5f6e5dd82a8e30",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malphite/support": {
+"hash": "91ded98dedafa722",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malphite/top": {
+"hash": "63ed880203d62001",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malzahar": {
+"hash": "776bba51077e69f4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malzahar/bot": {
+"hash": "63bc41c030c757cd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malzahar/mid": {
+"hash": "4e3bc6061a23fd62",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/malzahar/top": {
+"hash": "aaaac5b337d55066",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/maokai": {
+"hash": "6a6fad39af169321",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/maokai/jungle": {
+"hash": "92bc170e405b1972",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/maokai/support": {
+"hash": "51a9d9532817c8de",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/maokai/top": {
+"hash": "38f8bae7fad942e3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/masteryi": {
+"hash": "a600ad0c6b466458",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/masteryi/jungle": {
+"hash": "fa15f8c65af0ee27",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/masteryi/mid": {
+"hash": "c56762eb1d43a01a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/masteryi/top": {
+"hash": "2521225eeff91abb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mel": {
+"hash": "3bc473b6089e0d34",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mel/bot": {
+"hash": "7f6048c8432d3452",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mel/mid": {
+"hash": "048359e4dfd10ca5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mel/support": {
+"hash": "90cc4b32e84631af",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/milio": {
+"hash": "da2f285dc110d015",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/milio/support": {
+"hash": "aba14d8a8fdda877",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/missfortune": {
+"hash": "5ba74302d5dc82e9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/missfortune/bot": {
+"hash": "ec4d3f799983cab8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/missfortune/mid": {
+"hash": "6a9af5287fe3268b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/missfortune/support": {
+"hash": "428396e4b6a78ad1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/monkeyking": {
+"hash": "4f155bae1cc5b1e2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/monkeyking/jungle": {
+"hash": "b962b5278ca0d101",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/monkeyking/top": {
+"hash": "aa1244c12e32364c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mordekaiser": {
+"hash": "6ceb8075c260115c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mordekaiser/jungle": {
+"hash": "5c9fe73750c65258",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mordekaiser/mid": {
+"hash": "ddc6fb380701281c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/mordekaiser/top": {
+"hash": "74b752e0063c28df",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/morgana": {
+"hash": "96c4d61c9656124f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/morgana/jungle": {
+"hash": "cb8f0acd65442674",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/morgana/mid": {
+"hash": "ac933c706e7d3e2b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/morgana/support": {
+"hash": "f2be235179a6f054",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/naafiri": {
+"hash": "1829602d38a80453",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/naafiri/bot": {
+"hash": "bec17011ae543cab",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/naafiri/jungle": {
+"hash": "65176524135a3426",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/naafiri/mid": {
+"hash": "b371724fea2b74e3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/naafiri/top": {
+"hash": "5bd8ed7a4ab97b73",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nami": {
+"hash": "5e888d5dbc42933c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nami/support": {
+"hash": "145e7d7098766c9a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nasus": {
+"hash": "94054489dc9407e9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nasus/jungle": {
+"hash": "1fe3589441f2dd34",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nasus/mid": {
+"hash": "7e819d08362008ac",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nasus/top": {
+"hash": "8b328269d356c7ec",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nautilus": {
+"hash": "77aadf994899e036",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nautilus/support": {
+"hash": "06fc55b176a26e37",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko": {
+"hash": "3b44e17224ccadbc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko/bot": {
+"hash": "9b975b7d032794ec",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko/jungle": {
+"hash": "5acc828b696fa020",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko/mid": {
+"hash": "1bfc97c2203ce2fd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko/support": {
+"hash": "5e5f0daec5232d02",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/neeko/top": {
+"hash": "6dcbe0df69e4258a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nidalee": {
+"hash": "f0de7403e4b4a697",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nidalee/jungle": {
+"hash": "83cde2ed739b1dd7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nidalee/mid": {
+"hash": "26e1fdd937c29efe",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nidalee/support": {
+"hash": "ab56732f011bf770",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nidalee/top": {
+"hash": "e4dab75f621b10fd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nilah": {
+"hash": "df9fe2343db935fd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nilah/bot": {
+"hash": "f1f2d32c150d703a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nocturne": {
+"hash": "f4f99c3ad0fd8e37",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nocturne/jungle": {
+"hash": "c8dc950b1c26fe35",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nocturne/top": {
+"hash": "4edd8ecf0e1a7990",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nunu": {
+"hash": "7d775d313762b02c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nunu/jungle": {
+"hash": "592d5f448e139b42",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nunu/mid": {
+"hash": "7c666806418d1279",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/nunu/support": {
+"hash": "b16bcd7d3399b41c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/olaf": {
+"hash": "ba0d93011a1d985e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/olaf/bot": {
+"hash": "982afde138ef4ea5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/olaf/jungle": {
+"hash": "46f16137cd3305af",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/olaf/mid": {
+"hash": "63178c4df5c02331",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/olaf/top": {
+"hash": "a45860d4e29cb818",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/orianna": {
+"hash": "d0a99246415b2458",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/orianna/mid": {
+"hash": "2c60ae04c9dc60a7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/orianna/top": {
+"hash": "7e0440abee9c3894",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ornn": {
+"hash": "c6252cb214d75e1e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ornn/mid": {
+"hash": "1b85ed56b7cf1148",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ornn/top": {
+"hash": "17782e6a7e9a31ea",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon": {
+"hash": "e7150a746b59a4a6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon/bot": {
+"hash": "882f18afc911c361",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon/jungle": {
+"hash": "d044da49fe5581f6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon/mid": {
+"hash": "51794ba646bd404c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon/support": {
+"hash": "9b7502574860bc37",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pantheon/top": {
+"hash": "0c45a6ee510b1338",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/patch": {
+"hash": "3c6348b255806446",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/poppy": {
+"hash": "25529119bb8f6623",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/poppy/jungle": {
+"hash": "ea7bfea561962e1b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/poppy/support": {
+"hash": "2bce35e492d5e777",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/poppy/top": {
+"hash": "8632e6ce5160efca",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pyke": {
+"hash": "8baeef57ea9794b1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/pyke/support": {
+"hash": "7aad8f8a0436748b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana": {
+"hash": "1263260be6fe1455",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana/bot": {
+"hash": "02044546d0f7dcad",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana/jungle": {
+"hash": "fa7c078feb3b264f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana/mid": {
+"hash": "a3f6a5c0c5e9fee5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana/support": {
+"hash": "8858ea30815a268f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/qiyana/top": {
+"hash": "aa6280cbba31cee0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/quinn": {
+"hash": "a0c6363af8f68191",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/quinn/bot": {
+"hash": "4355f0bef010a9fd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/quinn/jungle": {
+"hash": "78d53b6856a443a8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/quinn/mid": {
+"hash": "dfdabee1d2e71db9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/quinn/top": {
+"hash": "d89b160c7617dd09",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rakan": {
+"hash": "191e6044949f887e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rakan/support": {
+"hash": "6322dc1d4b7c9097",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rammus": {
+"hash": "95ea8a38a3b73ef7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rammus/jungle": {
+"hash": "3b1053bafb7b78b7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rammus/support": {
+"hash": "b73c5b25c73d9e53",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/reksai": {
+"hash": "ee0b327bf0fb5bdc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/reksai/jungle": {
+"hash": "ec229a55096868ad",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/reksai/top": {
+"hash": "fc54e188aa7172ee",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rell": {
+"hash": "12215bf4fcce591d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rell/support": {
+"hash": "6154b827a438e240",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/renata": {
+"hash": "76380314add9bd66",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/renata/support": {
+"hash": "1f661a1137f38fc1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/renekton": {
+"hash": "3f5445fb14a41795",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/renekton/mid": {
+"hash": "5b84e20ca00969d7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/renekton/top": {
+"hash": "c93e419169840646",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rengar": {
+"hash": "23c888384b5b2ed6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rengar/jungle": {
+"hash": "752d023bc495d72f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rengar/support": {
+"hash": "e82e8a7b0bdb8e8f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rengar/top": {
+"hash": "786863b8af7a7bc2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/riven": {
+"hash": "9be6fa5eb45fa681",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/riven/bot": {
+"hash": "8f0b62bd00fe38d0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/riven/jungle": {
+"hash": "86c6469354bc34c1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/riven/mid": {
+"hash": "93c8ee3660260381",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/riven/top": {
+"hash": "534a33fc1d5f8aaf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rumble": {
+"hash": "5ddbe95f7adcaa9e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rumble/jungle": {
+"hash": "4e0830e744162d6e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rumble/mid": {
+"hash": "e38d277a22c2e87d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/rumble/top": {
+"hash": "61de19d53bca0764",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ryze": {
+"hash": "e82684e0b4ed077d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ryze/mid": {
+"hash": "82a041c888665eb3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ryze/top": {
+"hash": "b562716d9209d657",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/samira": {
+"hash": "6b280fc4d0fd5461",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/samira/bot": {
+"hash": "96ebd24cb2cb78dd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sejuani": {
+"hash": "13273db3de7e10e3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sejuani/jungle": {
+"hash": "8b223e302c9fd5da",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sejuani/support": {
+"hash": "b9b84b28afa3b8b4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sejuani/top": {
+"hash": "5a4442771278781c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/senna": {
+"hash": "cc0b24c327544564",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/senna/bot": {
+"hash": "1ea8744cfeb7fe03",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/senna/support": {
+"hash": "ac6b15cf2d1d77f9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/seraphine": {
+"hash": "3176fa31ca45ee53",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/seraphine/bot": {
+"hash": "f060df40ca8b47b3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/seraphine/mid": {
+"hash": "51f3dcb8383baf69",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/seraphine/support": {
+"hash": "6275bde6ea60e660",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sett": {
+"hash": "06fc25728c0af753",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sett/mid": {
+"hash": "4ab5a1584a2a0e0c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sett/support": {
+"hash": "2ef087e2d5a7764d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sett/top": {
+"hash": "ee52cae8a5798d77",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shaco": {
+"hash": "2b284791a5eed0a0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shaco/jungle": {
+"hash": "6360e8ac66b4dd25",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shaco/support": {
+"hash": "5c0f7e09568846d6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shaco/top": {
+"hash": "a5091a4749166a3d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shen": {
+"hash": "3a39c4f6782420c5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shen/jungle": {
+"hash": "9ef4b44dbe51d46d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shen/mid": {
+"hash": "c8ee52552ef9a41a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shen/support": {
+"hash": "a7f572d066a73ff7",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shen/top": {
+"hash": "6681ce3cf555124c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shyvana": {
+"hash": "d612219820a0979c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shyvana/jungle": {
+"hash": "b2613fe0f78a115c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/shyvana/top": {
+"hash": "ffc5712ade3749b4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/singed": {
+"hash": "0d61ebdc44a79484",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/singed/mid": {
+"hash": "469275709b447ac5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/singed/support": {
+"hash": "f89cbfb2e2a3b29e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/singed/top": {
+"hash": "33231a80a3ad229b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion": {
+"hash": "f958222054d6d1b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion/bot": {
+"hash": "2c7c6e9b51c303d4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion/jungle": {
+"hash": "d6b9e52ddfbf87ab",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion/mid": {
+"hash": "1e636758bc66761e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion/support": {
+"hash": "3de207da6ffa4a5b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sion/top": {
+"hash": "68d7a2d02bbb74d2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sivir": {
+"hash": "d2b14c340dec1908",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sivir/bot": {
+"hash": "8cb080be690543b8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/skarner": {
+"hash": "a5dc46bff36c35cc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/skarner/jungle": {
+"hash": "6b5da1673a0a719e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/skarner/support": {
+"hash": "bbb9e5549596bef0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/skarner/top": {
+"hash": "1f212644628bf6c9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/smolder": {
+"hash": "61230ceca31159b6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/smolder/bot": {
+"hash": "eb726df0ec48a367",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/smolder/mid": {
+"hash": "e3a1a898d2853bde",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/smolder/top": {
+"hash": "df3d34d5e7a59e46",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sona": {
+"hash": "a68e2ca101b11d0a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sona/support": {
+"hash": "1901969ba2311d31",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/soraka": {
+"hash": "878a93ce053d312f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/soraka/support": {
+"hash": "75eceb084a4998df",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/swain": {
+"hash": "e95d91936057ecc0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/swain/bot": {
+"hash": "9b5641852382af6b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/swain/mid": {
+"hash": "4d4f6bd2a13c5b59",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/swain/support": {
+"hash": "f7552d1655b4f4bd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/swain/top": {
+"hash": "fd10e2246274ff32",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas": {
+"hash": "0b59c01a9a310ef0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas/bot": {
+"hash": "e83fae472b961a1b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas/jungle": {
+"hash": "e42f704f94c396c4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas/mid": {
+"hash": "ca6f3dcaf981d2e9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas/support": {
+"hash": "f1e37dd1df577963",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/sylas/top": {
+"hash": "ac489623db71db0c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/syndra": {
+"hash": "bd56f95c86937c40",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/syndra/bot": {
+"hash": "d7496e97f779ee69",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/syndra/mid": {
+"hash": "3837fda553b4f6e9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/syndra/support": {
+"hash": "7e558658d01fada6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/syndra/top": {
+"hash": "bd2edc16879372aa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tahmkench": {
+"hash": "b216fe8f684bef85",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tahmkench/bot": {
+"hash": "272406309389df39",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tahmkench/support": {
+"hash": "14f61bd987d1ef70",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tahmkench/top": {
+"hash": "7c66354893a3897e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah": {
+"hash": "2700187eeb8d848f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah/bot": {
+"hash": "1b66c625cad441e1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah/jungle": {
+"hash": "6a6b0e2df04fde22",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah/mid": {
+"hash": "9d3c0230d0f46498",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah/support": {
+"hash": "ef48c08559c513bf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taliyah/top": {
+"hash": "5a0d69482397e4ed",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/talon": {
+"hash": "8ef342d24e985981",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/talon/jungle": {
+"hash": "0706318d6a97c81b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/talon/mid": {
+"hash": "e6a62fe039524dce",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taric": {
+"hash": "d2684f6e5db09a75",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/taric/support": {
+"hash": "f991ffa48d52852a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo": {
+"hash": "b6c017d26eac36e4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo/bot": {
+"hash": "c3583ddb3dd2daf6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo/jungle": {
+"hash": "062e89328bc0f195",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo/mid": {
+"hash": "63386033e28290bf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo/support": {
+"hash": "a5f51b1f0721a79b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/teemo/top": {
+"hash": "9069f779fd97db4d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/thresh": {
+"hash": "4790d0deb7f7f44b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/thresh/support": {
+"hash": "e6f462249ecf254d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tristana": {
+"hash": "8bffa0d6e45ab6c8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tristana/bot": {
+"hash": "a22622d5ed9b143f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tristana/mid": {
+"hash": "889593657fd297b0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tristana/top": {
+"hash": "b6a9e509629d1f9b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/trundle": {
+"hash": "917fa2724495f60d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/trundle/jungle": {
+"hash": "8fc97e70684b9f8b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/trundle/support": {
+"hash": "c8eccd1a7937f943",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/trundle/top": {
+"hash": "fdb0d4569008aac0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tryndamere": {
+"hash": "73b896179384f53f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tryndamere/jungle": {
+"hash": "4adf13144b688468",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tryndamere/mid": {
+"hash": "deb485e637ed9925",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/tryndamere/top": {
+"hash": "dc46b640594a25fc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twistedfate": {
+"hash": "bed21dc626e387ff",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twistedfate/bot": {
+"hash": "388796f8ceea2dd0",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twistedfate/mid": {
+"hash": "9f24dc135735fe04",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twistedfate/support": {
+"hash": "57733af68d19bc97",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twistedfate/top": {
+"hash": "8567d40c4453c832",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twitch": {
+"hash": "79344d0f9a9967da",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twitch/bot": {
+"hash": "fe9e14ef612fdf31",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twitch/mid": {
+"hash": "9a4c1c1ec091817e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/twitch/support": {
+"hash": "20cc4c03d766f0ef",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/udyr": {
+"hash": "c53b6d7bc0f1af57",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/udyr/jungle": {
+"hash": "6348c693d2a038f6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/udyr/top": {
+"hash": "0e332b38cd7fb4cf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/urgot": {
+"hash": "f2bd2914c4c1d40c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/urgot/mid": {
+"hash": "cd8085f6687958c2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/urgot/top": {
+"hash": "8c61b6c93e02e456",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/varus": {
+"hash": "3e4ed7812ba230ab",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/varus/bot": {
+"hash": "cda9f3ba50fd9e9b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/varus/mid": {
+"hash": "a62efd352364fa03",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/varus/top": {
+"hash": "ea9519d4dc74d845",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vayne": {
+"hash": "2df3f1f8a5be8e5a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vayne/bot": {
+"hash": "f592e4e7f286c683",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vayne/jungle": {
+"hash": "eb27c14ed7b0b7b8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vayne/mid": {
+"hash": "f5d4c680f1296b78",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vayne/top": {
+"hash": "9dec532ca171ec8a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/veigar": {
+"hash": "961ab7f138c15c0f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/veigar/bot": {
+"hash": "30f68b6d2f498663",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/veigar/mid": {
+"hash": "a7dfb8b09ada9d3c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/veigar/support": {
+"hash": "068e6c8b8bbec558",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/veigar/top": {
+"hash": "2c14e4f4812e5b5f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/velkoz": {
+"hash": "47e121afed974827",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/velkoz/bot": {
+"hash": "cd88e7ef3fa948e6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/velkoz/mid": {
+"hash": "e798277fd6162fb3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/velkoz/support": {
+"hash": "c46608eaef9f1faf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/velkoz/top": {
+"hash": "f6c3b2227b21fd64",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vex": {
+"hash": "3aef920e16979179",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vex/bot": {
+"hash": "e28d751c82b6203e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vex/mid": {
+"hash": "2082d14aeef15254",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vex/top": {
+"hash": "6355100125225913",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vi": {
+"hash": "48e95dc64005c742",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vi/jungle": {
+"hash": "b5b0401015a9e60a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viego": {
+"hash": "00b67649bfd7ae85",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viego/jungle": {
+"hash": "03baaf832a227189",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viego/mid": {
+"hash": "7c5ddd870ee89533",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viego/top": {
+"hash": "5bb44f58c240dc44",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viktor": {
+"hash": "774097777f25543b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viktor/bot": {
+"hash": "c9e553b578d80d51",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viktor/mid": {
+"hash": "3fc6fe7da1f09f3c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/viktor/top": {
+"hash": "168303bffab3cf98",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vladimir": {
+"hash": "3930b649a42706c1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vladimir/bot": {
+"hash": "bb8b173aa9d011bf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vladimir/mid": {
+"hash": "d68202bef4e08319",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/vladimir/top": {
+"hash": "17652d6b2277668c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/volibear": {
+"hash": "a2914679a1c5c24b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/volibear/jungle": {
+"hash": "795471b13ea18916",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/volibear/mid": {
+"hash": "467e421273c5c977",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/volibear/top": {
+"hash": "db253ef3d86ebb9e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/warwick": {
+"hash": "9049864b7fd3d2dc",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/warwick/jungle": {
+"hash": "784d24906d9639f2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/warwick/top": {
+"hash": "1781e3a29b4bdd2a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xayah": {
+"hash": "961d9ea8dd8628a3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xayah/bot": {
+"hash": "94c8fdaa2295855c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xerath": {
+"hash": "5e22488464b8ebd5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xerath/bot": {
+"hash": "0d9b02e7acad234a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xerath/mid": {
+"hash": "796f043627053ca8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xerath/support": {
+"hash": "1e39f8664bc22fee",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xinzhao": {
+"hash": "2efc158669798970",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xinzhao/jungle": {
+"hash": "b2f8a20375105282",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xinzhao/mid": {
+"hash": "1cab621851b04bbb",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/xinzhao/top": {
+"hash": "f87f5153bed89a2c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yasuo": {
+"hash": "67e984709b973c0f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yasuo/bot": {
+"hash": "40699f7a23bf9bb5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yasuo/mid": {
+"hash": "621b7893549ac04e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yasuo/top": {
+"hash": "3c6b7cdfc0c740d4",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yone": {
+"hash": "73521c52064976aa",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yone/bot": {
+"hash": "fc33abb78c9f2b52",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yone/mid": {
+"hash": "aebe0bcd06e13fe8",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yone/top": {
+"hash": "8e2dfa65192bb5bd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yorick": {
+"hash": "51a0be1d226c156c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yorick/mid": {
+"hash": "bc7e89c30cb12b87",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yorick/top": {
+"hash": "8449287e4031db75",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yunara": {
+"hash": "e1a8bd0ef76ce22b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yunara/bot": {
+"hash": "3c284800df9b456f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yuumi": {
+"hash": "b2902aec70a7d708",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/yuumi/support": {
+"hash": "c6ba77ea4a138dc5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zaahen": {
+"hash": "9d06df77e8387ca3",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zaahen/jungle": {
+"hash": "a1b9e8df24b6d441",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zaahen/top": {
+"hash": "2955d5b218f36795",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zac": {
+"hash": "66859eeae3bafbd9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zac/jungle": {
+"hash": "fbe501c14adfbcbd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zac/mid": {
+"hash": "6498c97cc3bfa5c2",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zac/support": {
+"hash": "0b9f1c42e533f65b",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zac/top": {
+"hash": "be8a30688dbd32c1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zed": {
+"hash": "0a28a16ea6715a3a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zed/bot": {
+"hash": "2872eeb3995ad60f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zed/jungle": {
+"hash": "a423fe7a5d566ff1",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zed/mid": {
+"hash": "7eb79ca0525aea44",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zed/top": {
+"hash": "94309aed7200d611",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zeri": {
+"hash": "d9d5ba03e6a5748a",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zeri/bot": {
+"hash": "d4212fd680a86d8d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zeri/jungle": {
+"hash": "47a8e6daf3ba5bd6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zeri/mid": {
+"hash": "bba010c9ccc98bb6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zeri/top": {
+"hash": "8b97c7a115440e0f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ziggs": {
+"hash": "14b56aaea4befac9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ziggs/bot": {
+"hash": "bca65d52c9f0eba5",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/ziggs/mid": {
+"hash": "4fe0e3aa3128e792",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zilean": {
+"hash": "58e60cb5251d1c2e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zilean/mid": {
+"hash": "312ff775eb06399e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zilean/support": {
+"hash": "de09784c1c9ad33f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zilean/top": {
+"hash": "b6507f9f91656127",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zoe": {
+"hash": "65ce86af3493f4a6",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zoe/bot": {
+"hash": "46a8592e52cc832f",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zoe/mid": {
+"hash": "86c75894dc7a75c9",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zoe/support": {
+"hash": "4f7b117157d61b4c",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zoe/top": {
+"hash": "152549ad482b3aef",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zyra": {
+"hash": "b617d978ccecbd7d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zyra/bot": {
+"hash": "ef52f8bd381ccf2e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zyra/jungle": {
+"hash": "1cdad0f64e37451d",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zyra/mid": {
+"hash": "6aab68caa47ab5cf",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/builds/zyra/support": {
+"hash": "1c1e815308b0c28e",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/privacy": {
+"hash": "2c5d6054e66d3c51",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/terms": {
+"hash": "9dfd592a9b61bacd",
+"lastmod": "2026-12-02"
+},
+"https://ingenioushunter.gg/tournaments": {
+"hash": "520b5565a3610880",
+"lastmod": "2026-12-02"
+}
+}
