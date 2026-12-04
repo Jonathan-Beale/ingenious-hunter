@@ -1,6 +1,6 @@
 {
 "https://ingenioushunter.gg/": {
-"hash": "6d1e82cbcfd558c3",
+"hash": "a59ad9d743ba76f6",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/": {
@@ -623,6 +623,10 @@
 "hash": "348b53aa440d0ff2",
 "lastmod": "2026-12-02"
 },
+"https://ingenioushunter.gg/builds/guides": {
+"hash": "c57dac7906dd4c18",
+"lastmod": "2026-12-02"
+},
 "https://ingenioushunter.gg/builds/gwen": {
 "hash": "3fa47d7527035977",
 "lastmod": "2026-12-02"
@@ -796,7 +800,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/jhin-bot-hubris": {
-"hash": "73fb85487f5deb0f",
+"hash": "d1ee63419ef85084",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/jhin/bot": {
@@ -1024,7 +1028,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/lee-sin-jungle-eclipse": {
-"hash": "fc9bd7361981c0cf",
+"hash": "ab6edede0fe07a96",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/leesin": {
@@ -1128,7 +1132,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/lulu-support-ardent-censer": {
-"hash": "865513dca663163c",
+"hash": "21780510493abac0",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/lulu/support": {
@@ -1504,7 +1508,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/patch": {
-"hash": "564703a82a4817f4",
+"hash": "f01c86ae0dc6107f",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/poppy": {
@@ -1596,7 +1600,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/record-without-copyrighted-music": {
-"hash": "1a342951499a6bec",
+"hash": "54a448cbc649855c",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/reksai": {
@@ -2356,7 +2360,7 @@
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/wpa-methodology": {
-"hash": "7410eda765977e6f",
+"hash": "f5feea24e1512cbb",
 "lastmod": "2026-12-02"
 },
 "https://ingenioushunter.gg/builds/xayah": {
